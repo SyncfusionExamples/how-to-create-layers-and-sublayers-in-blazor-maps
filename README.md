@@ -18,39 +18,37 @@ This sample demonstrates how to create and render layers and sublayers using the
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## Run with Visual Studio
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open the solution file:
+* Clone or download this repository.
+* Open the project (`Layers.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-   `Layers.sln`
+**Visual Studio Code**:
 
-3. Restore NuGet packages.
-4.  Build the solution.
-5. Run the application using `Ctrl+F5`.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `Layers.csproj` file is located.
+* Restore the project dependencies:
 
-**Visual Studio Code**
+```bash
+dotnet restore
+```
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the directory containing `.csproj` file.
-4. Restore the NuGet packages by running the following command:
-   ```bash
-   dotnet restore
-   ```
-5. Build the application by running the following command:
-   ```bash
-   dotnet build
-   ```
-6. Run the application by executing the following command:
-   ```bash
-   dotnet run
-   ```
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
